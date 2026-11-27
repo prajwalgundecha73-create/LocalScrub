@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-[#FAF9F7] text-[#1C1917] font-sans antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11", "ss01";
+    background-image: 
+      radial-gradient(at 20% 0%, rgba(255, 245, 245, 0.7) 0px, transparent 60%),
+      radial-gradient(at 80% 5%, rgba(248, 245, 255, 0.7) 0px, transparent 60%),
+      radial-gradient(at 50% 40%, rgba(250, 249, 247, 0.5) 0px, transparent 70%);
+    background-attachment: fixed;
+  }
+}
+
+/* Luminous Hero Wash */
+.hero-glow-mesh {
+  background: radial-gradient(circle at 50% 10%, rgba(254, 242, 242, 0.8) 0%, rgba(248, 245, 255, 0.5) 45%, rgba(250, 249, 247, 0) 75%);
+}
+
+/* McAfee Card Shadow */
+.mcafee-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E7E5E4;
+  box-shadow: 0 12px 40px -12px rgba(28, 25, 23, 0.08), 0 2px 6px -1px rgba(28, 25, 23, 0.03);
+  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.mcafee-card:hover {
+  box-shadow: 0 16px 40px -8px rgba(28, 25, 23, 0.12), 0 4px 12px 0 rgba(28, 25, 23, 0.04);
+  border-color: #D6D3D1;
+}
+
+/* Refined custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF9F7;
+}
+::-webkit-scrollbar-thumb {
+  background: #D6D3D1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B91C1C;
+}
